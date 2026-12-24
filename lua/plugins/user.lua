@@ -3,6 +3,7 @@
 
 ---@type LazySpec
 return {
+  { "emretuna/rex-nvim", opts = {} },
   {
     "NotAShelf/direnv.nvim",
     lazy = false,
